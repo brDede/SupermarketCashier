@@ -170,12 +170,12 @@ public class ProductManagementPanel extends JPanel {
         clearButton = new JButton("清空");
 
         // 设置按钮样式
-        addButton.setBackground(new Color(40, 167, 69));
-        addButton.setForeground(Color.WHITE);
-        updateButton.setBackground(new Color(0, 123, 255));
-        updateButton.setForeground(Color.WHITE);
-        deleteButton.setBackground(new Color(220, 53, 69));
-        deleteButton.setForeground(Color.WHITE);
+//        addButton.setBackground(new Color(40, 167, 69));
+//        addButton.setForeground(Color.WHITE);
+//        updateButton.setBackground(new Color(0, 123, 255));
+//        updateButton.setForeground(Color.WHITE);
+//        deleteButton.setBackground(new Color(220, 53, 69));
+//        deleteButton.setForeground(Color.WHITE);
 
         buttonPanel.add(addButton);
         buttonPanel.add(updateButton);

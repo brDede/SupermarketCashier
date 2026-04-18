@@ -71,8 +71,8 @@ public class CashierPanel extends JPanel {
         productIdField = new JTextField(15);
         quantityField = new JTextField("1", 15);
         addButton = new JButton("添加到购物车");
-        addButton.setBackground(new Color(40, 167, 69));
-        addButton.setForeground(Color.WHITE);
+//      addButton.setBackground(new Color(40, 167, 69));
+//      addButton.setForeground(Color.WHITE);
         addButton.setFont(new Font("微软雅黑", Font.BOLD, 14));
 
         inputPanel.add(new JLabel("商品编号:"));
@@ -108,11 +108,11 @@ public class CashierPanel extends JPanel {
         JPanel buttonPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 10));
 
         removeButton = new JButton("移除选中");
-        removeButton.setBackground(new Color(255, 193, 7));
-
+//        removeButton.setBackground(new Color(255, 193, 7));
+//
         clearButton = new JButton("清空购物车");
-        clearButton.setBackground(new Color(108, 117, 125));
-        clearButton.setForeground(Color.WHITE);
+//        clearButton.setBackground(new Color(108, 117, 125));
+//        clearButton.setForeground(Color.WHITE);
 
         buttonPanel.add(removeButton);
         buttonPanel.add(clearButton);
@@ -163,8 +163,8 @@ public class CashierPanel extends JPanel {
         // 结账按钮
         checkoutButton = new JButton("结账");
         checkoutButton.setFont(new Font("微软雅黑", Font.BOLD, 18));
-        checkoutButton.setBackground(new Color(0, 123, 255));
-        checkoutButton.setForeground(Color.WHITE);
+//        checkoutButton.setBackground(new Color(0, 123, 255));
+//        checkoutButton.setForeground(Color.WHITE);
         checkoutButton.setPreferredSize(new Dimension(250, 50));
 
         JPanel checkoutPanel = new JPanel(new FlowLayout(FlowLayout.CENTER));
